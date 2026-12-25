@@ -1,3 +1,5 @@
+-- Copyright (c) 2026 Zagomez (QwertyOzzi). Лицензия MIT: https://github.com/QwertyOzzi/arizona-nick-plates
+
 script_name('NickHighlight')
 script_author('Zagomez')
 script_version('2.1')

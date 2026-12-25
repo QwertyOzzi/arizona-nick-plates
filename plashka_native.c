@@ -1,3 +1,5 @@
+/* Copyright (c) 2026 Zagomez (QwertyOzzi). Лицензия MIT: https://github.com/QwertyOzzi/arizona-nick-plates */
+
 /*
  * Нативная часть zz_nick_highlight.lua: поиск ников в строке чата и рисование плашек.
  * Работает внутри _chat.asi, поэтому Lua не нужна ни на каждое сообщение, ни на каждый кадр.
